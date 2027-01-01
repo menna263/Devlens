@@ -14,3 +14,11 @@ frontend/node_modules/
 
 # Build files
 frontend/dist/
+# Generated ML datasets and models
+backend/data/raw/
+backend/data/processed/
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
